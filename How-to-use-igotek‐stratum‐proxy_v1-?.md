@@ -1,3 +1,5 @@
+
+***
 Welcome to the igotek-stratum-proxy_v1 wiki!
 
 -Install HiveOS to SSD.
@@ -12,9 +14,9 @@ Welcome to the igotek-stratum-proxy_v1 wiki!
 `sudo ln -s /opt/nodejs/bin/node /usr/local/bin/node `
 `sudo ln -s /opt/nodejs/bin/npm /usr/local/bin/npm `
 
-cd /home/user && mkdir proxy && cd proxy
-wget ---github-link---
-node stratum-proxy.js
+_cd /home/user && mkdir proxy && cd proxy_
+_wget ---github-link---_
+_node stratum-proxy.js_
 
 All done !
 
@@ -33,6 +35,3 @@ Each worker can use any wallet address, worker name and pool.
 
 Up to 10 rigs. Just contact me if you have higher than 10 rigs.
 I have different verisons. This is one is free to use. No dev fee.
-
-
-
