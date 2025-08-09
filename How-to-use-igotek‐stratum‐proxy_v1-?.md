@@ -14,9 +14,9 @@ Welcome to the igotek-stratum-proxy_v1 wiki!
 `sudo ln -s /opt/nodejs/bin/node /usr/local/bin/node `
 `sudo ln -s /opt/nodejs/bin/npm /usr/local/bin/npm `
 
-_cd /home/user && mkdir proxy && cd proxy_
-_wget ---github-link---_
-_node stratum-proxy.js_
+`cd /home/user && mkdir proxy && cd proxy`
+`wget ---github-link---`
+`node stratum-proxy.js`
 
 All done !
 
