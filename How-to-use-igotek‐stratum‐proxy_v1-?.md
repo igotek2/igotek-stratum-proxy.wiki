@@ -7,10 +7,10 @@ Welcome to the igotek-stratum-proxy_v1 wiki!
 -Install node.js 
 
 wget https://nodejs.org/dist/v18.19.0/node-v18.19.0-linux-x64.tar.xz
-tar -xf node-v18.19.0-linux-x64.tar.xz
-sudo mv node-v18.19.0-linux-x64 /opt/nodejs
-sudo ln -s /opt/nodejs/bin/node /usr/local/bin/node
-sudo ln -s /opt/nodejs/bin/npm /usr/local/bin/npm
+tar -xf node-v18.19.0-linux-x64.tar.xz 
+sudo mv node-v18.19.0-linux-x64 /opt/nodejs 
+sudo ln -s /opt/nodejs/bin/node /usr/local/bin/node 
+sudo ln -s /opt/nodejs/bin/npm /usr/local/bin/npm 
 
 cd /home/user && mkdir proxy && cd proxy
 wget ---github-link---
